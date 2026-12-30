@@ -1,0 +1,30 @@
+{
+  "name": "skyline-ng",
+  "version": "1.0.0",
+  "description": "Six-city weather and rainfall forecasts for Nigeria",
+  "main": "index.ts",
+  "scripts": {
+    "test": "node --test tests.mjs",
+    "start": "expo start",
+    "typecheck": "tsc --noEmit",
+    "web": "expo start --web",
+    "export:web": "expo export -p web",
+    "smoke": "node smoke.cjs"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~6.1.2",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@types/react": "~19.1.10",
+    "expo": "~54.0.33",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-native": "^0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-web": "^0.21.4",
+    "typescript": "~5.9.2"
+  },
+  "private": true,
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  }
+}

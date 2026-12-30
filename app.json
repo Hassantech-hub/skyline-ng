@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Skyline NG",
+    "slug": "skyline-ng",
+    "version": "1.0.0",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "io.github.hassantechhub.skyline"
+    },
+    "ios": {
+      "bundleIdentifier": "io.github.hassantechhub.skyline"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "experiments": {
+      "baseUrl": "/skyline"
+    }
+  }
+}
